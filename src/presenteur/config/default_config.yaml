@@ -1,0 +1,29 @@
+#######################################################################################################################
+# Name:         Presenteur - yaml config
+# Description:  YAML config for Presenteur
+#######################################################################################################################
+
+# Overlay settings
+overlay:
+  monitor_id: 0   # 0 means the default monitor
+
+# Spotlight
+spotlight:
+  enable: true
+  radius: 120
+
+# Coloured ring around the spotlight
+  ring_enable: true
+  ring_thickness: 5
+  ring_colour: [1, 1, 0, 1]
+
+# Laserdot
+laserdot:
+  enable: false
+  radius: 5
+  colour: [1, 1, 0, 1]
+
+# Interprocess communication (IPC) server
+ipc_server:
+  address: "127.0.0.1"
+  port: 24680

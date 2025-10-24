@@ -1,0 +1,8 @@
+# Pre-commit config
+
+repos:
+  - repo: https://github.com/google/yapf
+    rev: v0.43.0 # Use the latest stable version
+    hooks:
+      - id: yapf
+        name: yapf
